@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jouinimohamedwael"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-JOUINI%20Mohamed%20Wael-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://pypi.org/project/fme-mcp-ultra/"><img alt="PyPI fme-mcp-ultra" src="https://img.shields.io/pypi/v/fme-mcp-ultra?style=flat-square&logo=pypi&logoColor=white&label=PyPI%20fme-mcp-ultra&color=3775A9"></a>
-  <a href="https://github.com/mwjouini/fme-mcp-ultra"><img alt="GitHub fme-mcp-ultra" src="https://img.shields.io/badge/GitHub-fme--mcp--ultra-2f9e8f?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://glama.ai/mcp/servers/mwjouini/fme-mcp-ultra"><img alt="Glama Score" src="https://glama.ai/mcp/servers/mwjouini/fme-mcp-ultra/badges/score.svg"></a>
+  <a href="https://pypi.org/project/fme-mcp/"><img alt="PyPI fme-mcp" src="https://img.shields.io/pypi/v/fme-mcp?style=flat-square&logo=pypi&logoColor=white&label=PyPI%20fme-mcp&color=3775A9"></a>
+  <a href="https://github.com/mwjouini/fme-mcp"><img alt="GitHub fme-mcp" src="https://img.shields.io/badge/GitHub-fme--mcp-2f9e8f?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://glama.ai/mcp/servers/mwjouini/fme-mcp"><img alt="Glama Score" src="https://glama.ai/mcp/servers/mwjouini/fme-mcp/badges/score.svg"></a>
   <a href="https://plugins.qgis.org/plugins/OpenGeoDataFR/"><img alt="Official QGIS Plugin" src="https://img.shields.io/badge/QGIS%20Repository-OpenGeoData%20France-589632?style=flat-square&logo=qgis&logoColor=white"></a>
   <a href="https://plugins.qgis.org/plugins/geoban_france/"><img alt="Official QGIS Plugin" src="https://img.shields.io/badge/QGIS%20Repository-GeoBan%20France-589632?style=flat-square&logo=qgis&logoColor=white"></a>
   <a href="https://spanc.cc-sablons.com"><img alt="WebGIS Platform SPANC" src="https://img.shields.io/badge/Web%20Portal-SPANC%20Platform-0284c7?style=flat-square&logo=googlechrome&logoColor=white"></a>
@@ -24,7 +24,7 @@
 
 ## Profile
 
-GIS Manager at the Communauté de Communes des Sablons, in charge of the drinking water, wastewater and stormwater network data (STAR-Eau, RAEPA) and the tools built on it. Automates spatial ETL with FME (FME Form Advanced certified), Python and PyQGIS. Author of two plugins on the official QGIS repository and of **`fme-mcp-ultra`**, an MCP server that lets AI agents inspect, run and debug FME workspaces. Holds two Master's degrees, in Geomatics & Remote Sensing and in Urban Planning.
+GIS Manager at the Communauté de Communes des Sablons, in charge of the drinking water, wastewater and stormwater network data (STAR-Eau, RAEPA) and the tools built on it. Automates spatial ETL with FME (FME Form Advanced certified), Python and PyQGIS. Author of two plugins on the official QGIS repository and of **`fme-mcp`**, an MCP server that lets AI agents inspect, run and debug FME workspaces, from FME 2018 to 2026. Holds two Master's degrees, in Geomatics & Remote Sensing and in Urban Planning.
 
 ---
 
@@ -42,7 +42,7 @@ GIS Manager at the Communauté de Communes des Sablons, in charge of the drinkin
 
 | Project | Domain & Technologies | Links |
 | :--- | :--- | :---: |
-| <a href="https://github.com/mwjouini/fme-mcp-ultra"><img src="https://raw.githubusercontent.com/mwjouini/fme-mcp-ultra/main/docs/assets/logo.png" alt="fme-mcp-ultra logo" width="36" height="36" align="left" style="margin-right: 10px;" /></a> **fme-mcp-ultra**<br>*(MCP server, PyPI package)* | Model Context Protocol (MCP) server for Safe Software FME (2018.0 to 2026+), FME Form and FME Flow. AI agents such as Claude Code, Cursor or Codex can use it to read, diagnose and run FME workspaces and inspect their pipelines. Published on PyPI, covered by 32 automated test suites, with sandboxed paths and commands. | [PyPI Package](https://pypi.org/project/fme-mcp-ultra/) • [GitHub Repository](https://github.com/mwjouini/fme-mcp-ultra) • [Glama Registry](https://glama.ai/mcp/servers/mwjouini/fme-mcp-ultra) |
+| <a href="https://github.com/mwjouini/fme-mcp"><img src="https://raw.githubusercontent.com/mwjouini/fme-mcp/main/docs/assets/logo.png" alt="fme-mcp logo" width="36" height="36" align="left" style="margin-right: 10px;" /></a> **fme-mcp**<br>*(MCP server, PyPI package, v1.1)* | Model Context Protocol server for Safe Software FME, from FME 2018.0 to 2026+: FME Form locally (`fme.exe`, `fmeobjects`) and FME Flow through its REST API v3/v4. Any MCP client (Claude Desktop, Claude Code, Cursor, VS Code, Windsurf, LangChain, OpenAI Agents SDK) can discover, inspect, audit and run FME workspaces with 50+ tools in 10 domains, including reprojection, overlay, data profiling and data contracts. Security on by default: directory sandbox, command guard, SSRF filtering, role-based access, secret and PII redaction, and an HMAC-chained audit log. Ships as a one-command installer, standalone binaries, a Docker image and a PyPI package; CI runs Bandit, pip-audit and gitleaks. | [PyPI Package](https://pypi.org/project/fme-mcp/) • [GitHub Repository](https://github.com/mwjouini/fme-mcp) • [Documentation](https://mwjouini.github.io/fme-mcp/) • [Glama Registry](https://glama.ai/mcp/servers/mwjouini/fme-mcp) |
 | **QGIS CAD Suite** *(QGIS 3.x / 4.x plugin, private beta)* | CAD drafting environment inside QGIS: ribbon, crosshair cursor, live object snapping (OSNAP), a command line with autocompletion, ByLayer properties, CRS detection before DWG/DXF import, conversion to Lambert-93, and ISO 7200 A3/A4 title blocks. | *Private repository, demo on request* |
 | **OpenGeoData France** *(Official QGIS Plugin)* | Search and one-click import of French open geodata (IGN GéoPlateforme, Cadastre PCI, GPU urbanism documents, BAN, ZNIEFF/Natura 2000, PPRN, 1950s aerial photos, Pléiades imagery), clipped to a region, department, EPCI or commune. Version 1.1 runs on QGIS 3.22 to 4.x; CI tests it on both QGIS 3 and QGIS 4, and a weekly job checks that its 45 data services still answer. | [QGIS Plugin Portal](https://plugins.qgis.org/plugins/OpenGeoDataFR/) • [GitHub Repository](https://github.com/mwjouini/OpenGeoData-France) |
 | **GeoBan France** *(Official QGIS Plugin)* | PyQGIS plugin for address geocoding (BAN, the French national address database) and cadastral parcel lookup (IGN API Carto), with a one-click A4 PDF map layout. | [QGIS Plugin Portal](https://plugins.qgis.org/plugins/geoban_france/) • [GitHub Repository](https://github.com/mwjouini/GeoBan-France) |
@@ -142,6 +142,6 @@ GIS Manager at the Communauté de Communes des Sablons, in charge of the drinkin
 - 📧 **Email**: [mohamed.wael.jouini@gmail.com](mailto:mohamed.wael.jouini@gmail.com)
 - 💼 **LinkedIn**: [linkedin.com/in/jouinimohamedwael](https://www.linkedin.com/in/jouinimohamedwael)
 - 🐙 **GitHub**: [github.com/mwjouini](https://github.com/mwjouini)
-- 📦 **PyPI**: [pypi.org/project/fme-mcp-ultra](https://pypi.org/project/fme-mcp-ultra/)
-- 🗺️ **Projects & Extensions**: [fme-mcp-ultra](https://github.com/mwjouini/fme-mcp-ultra) • [OpenGeoData France](https://plugins.qgis.org/plugins/OpenGeoDataFR/) • [GeoBan France](https://plugins.qgis.org/plugins/geoban_france/) • [SPANC Web Portal](https://spanc.cc-sablons.com)
+- 📦 **PyPI**: [pypi.org/project/fme-mcp](https://pypi.org/project/fme-mcp/)
+- 🗺️ **Projects & Extensions**: [fme-mcp](https://github.com/mwjouini/fme-mcp) • [fme-mcp docs](https://mwjouini.github.io/fme-mcp/) • [OpenGeoData France](https://plugins.qgis.org/plugins/OpenGeoDataFR/) • [GeoBan France](https://plugins.qgis.org/plugins/geoban_france/) • [SPANC Web Portal](https://spanc.cc-sablons.com)
 - 📄 **Full Resume**: [Download CV (PDF)](CV_Mohamed_Wael_Jouini.pdf)
